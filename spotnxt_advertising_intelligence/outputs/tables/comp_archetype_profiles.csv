@@ -1,0 +1,6 @@
+archetype_id,n_ads,pct_ads,mean_discount,mean_headline_len,mean_primary_len,pct_social_proof,pct_price_mention,pct_urgency,mean_active_days,top_format,top_funnel,top_angle,archetype_name
+0,86,14.3,15.7,56.06,240.79,20.93,32.56,100.0,36.48,Video,Conversion,Urgency,Urgency & Scarcity Promoters
+1,90,15.0,15.0,55.16,244.8,100.0,0.0,0.0,34.08,Video,Awareness,Discount,Social-Proof & Trust Builders
+2,208,34.7,16.3,58.25,233.35,0.0,0.0,0.0,37.91,Video,Conversion,Product Benefit,Balanced Video Storytellers
+3,149,24.8,14.93,56.89,248.82,0.0,100.0,0.0,38.45,Video,Consideration,Problem-Solution,Price-Transparent Direct Sellers
+4,67,11.2,15.9,53.54,216.0,100.0,100.0,22.39,34.87,Video,Consideration,Urgency,Social-Proof & Trust Builders (4)

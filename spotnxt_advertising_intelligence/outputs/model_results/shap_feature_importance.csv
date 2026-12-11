@@ -1,0 +1,85 @@
+transformed_feature,mean_abs_shap,direction_corr
+num__average_order_value,0.38772,0.97
+cat__funnel_stage_Conversion,0.05268,0.954
+num__log_daily_spend,0.04613,0.782
+num__daily_spend,0.04357,0.579
+cat__platform_x_funnel_Meta | Conversion,0.0369,0.954
+num__days_since_start,0.02255,-0.073
+num__day_of_week,0.00947,-0.471
+num__week_of_month,0.00834,-0.034
+cat__message_angle_Product Benefit,0.00651,-0.87
+cat__industry_Food & Beverage,0.00493,0.9
+cat__message_angle_Discount,0.00475,-0.64
+cat__message_angle_Social Proof,0.00435,0.887
+cat__funnel_stage_Awareness,0.00392,-0.855
+cat__platform_x_format_Meta | Video,0.00308,0.676
+cat__industry_Beauty,0.00294,-0.941
+cat__platform_x_funnel_Meta | Awareness,0.00279,-0.824
+cat__message_angle_Lifestyle,0.00266,-0.896
+cat__creative_format_Video,0.00255,0.2
+cat__funnel_x_format_Conversion | Video,0.00238,0.941
+cat__funnel_stage_Consideration,0.00209,-0.891
+cat__message_angle_Problem-Solution,0.00188,0.853
+cat__industry_x_angle_Fashion | Product Benefit,0.00177,-0.986
+num__is_weekend,0.00145,-0.748
+cat__funnel_x_format_Awareness | Image,0.00144,-0.929
+cat__funnel_x_format_Consideration | Video,0.0013,-0.826
+cat__platform_x_format_Meta | Carousel,0.00125,0.812
+cat__industry_x_angle_Electronics | Product Benefit,0.00121,-0.894
+cat__platform_Meta,0.0012,0.823
+cat__funnel_x_format_Awareness | Carousel,0.00116,-0.906
+num__month,0.00113,0.0
+cat__industry_Fashion,0.00111,-0.267
+cat__creative_format_Image,0.00106,-0.788
+cat__industry_x_angle_Fashion | Problem-Solution,0.00101,0.858
+cat__platform_x_format_Meta | Image,0.00101,-0.532
+cat__creative_format_Collection,0.00098,0.08
+cat__funnel_x_format_Awareness | Video,0.00091,0.879
+cat__platform_x_funnel_Meta | Consideration,0.00091,-0.8
+cat__platform_Google,0.00088,-0.813
+cat__funnel_x_format_Conversion | Carousel,0.00085,0.759
+cat__platform_x_format_Meta | Collection,0.00084,-0.749
+cat__industry_Electronics,0.00083,-0.2
+cat__funnel_x_format_Awareness | Collection,0.00083,-0.612
+cat__industry_Home & Living,0.00079,-0.382
+cat__funnel_x_format_Conversion | Image,0.00073,0.717
+cat__funnel_x_format_Consideration | Collection,0.00072,-0.721
+cat__platform_x_format_Google | Image,0.00066,-0.852
+cat__creative_format_Carousel,0.00054,-0.065
+cat__funnel_x_format_Consideration | Image,0.00046,-0.588
+cat__funnel_x_format_Conversion | Collection,0.00043,-0.676
+cat__platform_x_funnel_Google | Consideration,0.00042,-0.872
+cat__industry_x_angle_Fashion | Social Proof,0.00041,0.92
+cat__industry_x_angle_Fashion | Urgency,0.00038,-0.86
+cat__message_angle_Urgency,0.00033,-0.119
+cat__industry_x_angle_Home & Living | Problem-Solution,0.00033,-0.845
+cat__funnel_x_format_Consideration | Carousel,0.0003,0.057
+cat__platform_x_funnel_Google | Awareness,0.00029,-0.305
+cat__industry_x_angle_Beauty | Problem-Solution,0.00028,-0.878
+cat__industry_x_angle_Fashion | Lifestyle,0.00024,-0.92
+cat__platform_x_format_Google | Carousel,0.00023,-0.788
+cat__industry_x_angle_Electronics | Lifestyle,0.0002,0.909
+cat__industry_x_angle_Home & Living | Urgency,0.00015,0.845
+cat__platform_x_format_Google | Video,0.00013,0.849
+cat__platform_x_format_Google | Collection,8e-05,0.72
+cat__industry_x_angle_Fashion | Discount,8e-05,0.727
+cat__industry_x_angle_Electronics | Problem-Solution,7e-05,0.839
+cat__platform_x_funnel_Google | Conversion,7e-05,-0.267
+cat__industry_x_angle_Electronics | Urgency,6e-05,-0.786
+cat__industry_x_angle_Food & Beverage | Lifestyle,4e-05,-0.83
+cat__industry_x_angle_Food & Beverage | Social Proof,4e-05,0.675
+cat__industry_x_angle_Home & Living | Lifestyle,4e-05,-0.767
+cat__industry_x_angle_Beauty | Product Benefit,2e-05,0.425
+cat__industry_x_angle_Electronics | Discount,0.0,0.0
+cat__industry_x_angle_Beauty | Discount,0.0,0.0
+cat__industry_x_angle_Beauty | Urgency,0.0,0.0
+cat__industry_x_angle_Beauty | Social Proof,0.0,0.0
+cat__industry_x_angle_Beauty | Lifestyle,0.0,0.0
+cat__industry_x_angle_Home & Living | Discount,0.0,0.0
+cat__industry_x_angle_Food & Beverage | Urgency,0.0,0.0
+cat__industry_x_angle_Food & Beverage | Problem-Solution,0.0,0.0
+cat__industry_x_angle_Food & Beverage | Product Benefit,0.0,0.0
+cat__industry_x_angle_Food & Beverage | Discount,0.0,0.0
+cat__industry_x_angle_Electronics | Social Proof,0.0,0.0
+cat__industry_x_angle_Home & Living | Product Benefit,0.0,0.0
+cat__industry_x_angle_Home & Living | Social Proof,0.0,0.0

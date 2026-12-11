@@ -1,0 +1,61 @@
+brand_id,primary_industry,n_ads,n_formats,n_angles,n_funnel_stages,n_platforms,format_entropy,angle_entropy,mean_discount_pct,mean_persuasion_cues,mean_active_days,diversity_composite_index,strategy_style
+Brand_041,Beauty,8,4,6,3,2,1.906,2.5,14.38,2.12,48.88,0.972,Diversified Multi-Angle
+Brand_016,Fashion,12,4,6,3,2,1.825,2.522,13.75,1.42,29.67,0.956,Diversified Multi-Angle
+Brand_009,Beauty,11,4,6,3,2,1.868,2.369,15.91,1.36,35.55,0.937,Diversified Multi-Angle
+Brand_015,Food & Beverage,14,4,6,3,2,1.727,2.468,12.5,1.5,37.29,0.921,Diversified Multi-Angle
+Brand_031,Fashion,10,3,6,3,2,1.571,2.522,20.0,2.0,44.4,0.893,Diversified Multi-Angle
+Brand_019,Beauty,15,4,5,3,2,1.782,2.257,13.0,1.73,34.73,0.893,Diversified Multi-Angle
+Brand_033,Beauty,11,4,5,3,2,1.79,2.231,12.73,1.18,41.73,0.89,Diversified Multi-Angle
+Brand_048,Electronics,14,4,5,3,2,1.724,2.306,11.43,1.57,32.43,0.888,Diversified Multi-Angle
+Brand_035,Fashion,11,4,5,3,2,1.868,2.118,18.64,1.64,33.27,0.887,Diversified Multi-Angle
+Brand_057,Beauty,12,4,5,3,2,1.73,2.292,19.58,1.33,37.0,0.887,Diversified Multi-Angle
+Brand_006,Beauty,17,4,5,3,2,1.739,2.278,17.06,1.35,37.29,0.886,Diversified Multi-Angle
+Brand_013,Electronics,12,4,5,3,2,1.784,2.189,13.33,1.58,35.83,0.88,Diversified Multi-Angle
+Brand_003,Fashion,10,4,6,3,2,1.571,2.446,16.5,2.1,30.4,0.878,Diversified Multi-Angle
+Brand_024,Beauty,14,4,5,3,2,1.835,2.093,8.93,1.5,41.71,0.874,Diversified Multi-Angle
+Brand_012,Beauty,9,4,5,3,2,1.837,2.059,12.78,1.56,27.22,0.867,Diversified Multi-Angle
+Brand_002,Electronics,14,4,5,3,2,1.788,2.074,17.14,1.71,42.86,0.858,Diversified Multi-Angle
+Brand_010,Home & Living,10,4,5,3,2,1.685,2.171,17.0,2.3,37.0,0.852,Diversified Multi-Angle
+Brand_007,Food & Beverage,8,4,4,3,2,2.0,1.75,14.38,1.62,38.25,0.847,Diversified Multi-Angle
+Brand_043,Beauty,10,4,4,3,1,1.846,1.922,10.0,1.3,40.4,0.843,Diversified Multi-Angle
+Brand_060,Fashion,9,3,6,3,1,1.436,2.419,7.22,1.56,43.89,0.839,Diversified Multi-Angle
+Brand_008,Food & Beverage,13,4,5,3,2,1.614,2.192,18.46,1.54,38.77,0.838,Diversified Multi-Angle
+Brand_059,Home & Living,17,4,5,3,2,1.659,2.133,16.47,1.65,38.29,0.838,Diversified Multi-Angle
+Brand_040,Electronics,7,4,4,3,2,1.842,1.842,17.86,1.57,32.29,0.826,Diversified Multi-Angle
+Brand_051,Beauty,12,4,5,3,2,1.65,2.085,16.67,2.0,32.75,0.826,Diversified Multi-Angle
+Brand_029,Home & Living,10,4,6,3,2,1.357,2.446,18.5,1.4,39.8,0.824,Diversified Multi-Angle
+Brand_005,Electronics,10,4,6,3,2,1.357,2.446,15.5,1.5,34.5,0.824,Diversified Multi-Angle
+Brand_055,Home & Living,17,3,6,3,2,1.333,2.469,18.82,2.0,40.29,0.823,Diversified Multi-Angle
+Brand_047,Home & Living,8,3,5,3,2,1.561,2.156,20.0,1.88,26.12,0.818,Diversified Multi-Angle
+Brand_014,Food & Beverage,10,3,6,3,2,1.295,2.446,15.0,1.6,33.0,0.809,Diversified Multi-Angle
+Brand_001,Fashion,12,3,5,3,2,1.459,2.23,20.0,1.5,39.42,0.807,Diversified Multi-Angle
+Brand_032,Food & Beverage,12,3,5,3,2,1.555,2.085,11.25,1.58,35.58,0.802,Concentrated / Focused
+Brand_027,Food & Beverage,13,4,4,3,2,1.826,1.738,16.15,1.69,38.46,0.801,Concentrated / Focused
+Brand_045,Beauty,12,3,5,3,2,1.555,2.055,10.83,1.67,40.67,0.796,Concentrated / Focused
+Brand_050,Electronics,7,3,5,2,2,1.379,2.236,18.57,1.71,47.43,0.788,Concentrated / Focused
+Brand_022,Beauty,7,3,5,3,2,1.379,2.236,18.57,1.43,30.0,0.788,Concentrated / Focused
+Brand_026,Home & Living,13,4,5,3,2,1.76,1.7,14.23,2.38,34.15,0.777,Concentrated / Focused
+Brand_056,Home & Living,15,4,4,3,2,1.746,1.706,14.67,1.93,33.87,0.775,Concentrated / Focused
+Brand_025,Electronics,8,3,5,3,2,1.299,2.25,17.5,1.75,45.88,0.771,Concentrated / Focused
+Brand_052,Home & Living,8,3,4,3,2,1.561,1.906,12.5,2.12,43.12,0.768,Concentrated / Focused
+Brand_004,Home & Living,7,3,4,3,2,1.449,1.95,11.43,1.14,40.29,0.749,Concentrated / Focused
+Brand_053,Home & Living,6,3,4,3,2,1.459,1.918,14.17,1.83,24.83,0.745,Concentrated / Focused
+Brand_046,Food & Beverage,11,3,5,3,2,1.241,2.187,20.45,1.91,30.55,0.744,Concentrated / Focused
+Brand_042,Home & Living,11,2,6,2,2,0.994,2.482,9.55,1.64,31.73,0.741,Concentrated / Focused
+Brand_030,Fashion,8,3,4,3,2,1.406,1.906,21.25,1.38,38.5,0.729,Concentrated / Focused
+Brand_044,Fashion,7,3,4,3,2,1.449,1.842,20.71,1.57,42.0,0.727,Concentrated / Focused
+Brand_038,Electronics,5,3,4,3,1,1.371,1.922,12.0,1.6,29.0,0.724,Concentrated / Focused
+Brand_023,Home & Living,9,3,4,3,2,1.392,1.891,23.33,1.67,31.78,0.723,Concentrated / Focused
+Brand_034,Beauty,12,4,4,3,2,1.418,1.855,13.33,1.75,33.25,0.722,Concentrated / Focused
+Brand_028,Beauty,7,4,3,3,2,1.95,1.149,18.57,1.29,31.43,0.715,Concentrated / Focused
+Brand_049,Electronics,7,3,4,3,2,1.379,1.842,17.14,1.57,27.0,0.71,Concentrated / Focused
+Brand_018,Electronics,8,2,5,3,2,1.0,2.25,10.62,1.38,44.12,0.696,Concentrated / Focused
+Brand_021,Food & Beverage,10,3,4,3,2,1.295,1.846,19.0,1.6,28.5,0.69,Concentrated / Focused
+Brand_036,Beauty,6,2,5,3,2,0.918,2.252,14.17,1.67,37.67,0.676,Concentrated / Focused
+Brand_054,Fashion,4,3,3,3,2,1.5,1.5,15.0,1.75,34.5,0.672,Concentrated / Focused
+Brand_039,Beauty,6,3,3,3,2,1.459,1.459,18.33,1.33,52.67,0.654,Concentrated / Focused
+Brand_011,Beauty,5,3,3,3,2,1.522,1.371,20.0,1.6,40.0,0.652,Concentrated / Focused
+Brand_020,Electronics,11,3,5,2,2,0.866,2.187,20.0,1.82,47.0,0.65,Concentrated / Focused
+Brand_058,Home & Living,6,2,4,3,2,0.65,1.918,15.83,1.33,38.83,0.543,Concentrated / Focused
+Brand_037,Food & Beverage,6,1,4,3,2,-0.0,1.918,13.33,2.33,44.67,0.38,Concentrated / Focused
+Brand_017,Electronics,6,2,2,3,2,0.918,0.65,20.0,1.5,34.5,0.358,Concentrated / Focused

@@ -1,0 +1,3 @@
+cluster_id,n_rows,pct_rows,mean_spend,median_roas,mean_roas,mean_ctr,mean_cvr,mean_aov,total_spend,total_revenue,top_funnel,cluster_name
+0,878,48.8,5919.9715,3.0173,3.1903,0.0124,0.0201,2660.867,5197735.0,16580993.11,Consideration,Low-Scale Underperformers
+1,922,51.2,6824.0401,12.1282,14.4237,0.0146,0.0334,4537.5677,6291764.98,88704881.92,Conversion,High-Scale Efficient Winners

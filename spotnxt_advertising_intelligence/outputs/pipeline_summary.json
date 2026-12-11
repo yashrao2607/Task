@@ -1,0 +1,9 @@
+{
+  "audit_rows": {
+    "competitor_ads": 600,
+    "campaign_performance": 1800
+  },
+  "best_model": "RandomForest",
+  "sql_queries_executed": 9,
+  "n_recommendations": 5
+}

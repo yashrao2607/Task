@@ -1,0 +1,601 @@
+ad_id,industry,creative_format,message_angle,headline_length_chars,primary_text_length_chars,offer_discount_pct,landing_page_type,has_social_proof,has_price_mention,has_urgency_language
+AD00001,Fashion,Image,Lifestyle,73,339,0,Product Page,1,0,0
+AD00002,Food & Beverage,Video,Social Proof,35,377,15,Lead Form,0,1,0
+AD00003,Beauty,Carousel,Urgency,46,220,30,Product Page,1,0,1
+AD00004,Fashion,Image,Problem-Solution,54,218,10,Landing Page,0,1,0
+AD00005,Beauty,Image,Social Proof,51,346,20,Collection Page,0,0,0
+AD00006,Beauty,Image,Urgency,69,148,25,Landing Page,0,0,1
+AD00007,Food & Beverage,Video,Urgency,62,283,15,Landing Page,0,1,1
+AD00008,Food & Beverage,Video,Urgency,83,353,15,Lead Form,0,0,1
+AD00009,Home & Living,Image,Social Proof,42,107,20,Product Page,1,0,0
+AD00010,Fashion,Carousel,Lifestyle,71,107,0,Product Page,1,0,0
+AD00011,Electronics,Video,Urgency,53,144,40,Lead Form,0,0,1
+AD00012,Electronics,Image,Lifestyle,53,315,30,Lead Form,1,0,0
+AD00013,Food & Beverage,Carousel,Social Proof,25,288,15,Product Page,0,1,0
+AD00014,Food & Beverage,Video,Social Proof,63,157,0,Lead Form,0,0,0
+AD00015,Food & Beverage,Image,Product Benefit,39,227,15,Collection Page,0,1,0
+AD00016,Home & Living,Image,Urgency,51,181,15,Product Page,1,0,1
+AD00017,Food & Beverage,Image,Discount,90,333,10,Product Page,1,0,0
+AD00018,Home & Living,Video,Social Proof,80,121,25,Landing Page,0,1,0
+AD00019,Electronics,Video,Urgency,29,379,0,Landing Page,0,1,1
+AD00020,Home & Living,Carousel,Discount,46,321,20,Collection Page,0,1,0
+AD00021,Fashion,Video,Problem-Solution,73,372,0,Product Page,0,1,0
+AD00022,Beauty,Carousel,Social Proof,35,51,0,Lead Form,0,1,0
+AD00023,Beauty,Image,Urgency,81,94,25,Product Page,1,1,1
+AD00024,Home & Living,Video,Problem-Solution,40,232,40,Landing Page,1,1,0
+AD00025,Fashion,Video,Urgency,74,346,40,Collection Page,0,0,1
+AD00026,Electronics,Video,Urgency,58,394,5,Lead Form,1,0,1
+AD00027,Beauty,Video,Product Benefit,38,133,30,Landing Page,0,1,0
+AD00028,Home & Living,Video,Problem-Solution,41,388,25,Landing Page,0,0,0
+AD00029,Fashion,Video,Social Proof,51,266,0,Landing Page,1,0,0
+AD00030,Beauty,Video,Problem-Solution,31,130,0,Landing Page,0,0,0
+AD00031,Home & Living,Video,Product Benefit,49,391,0,Product Page,0,1,0
+AD00032,Home & Living,Carousel,Social Proof,77,354,20,Collection Page,0,0,0
+AD00033,Home & Living,Image,Problem-Solution,30,201,5,Product Page,0,1,0
+AD00034,Beauty,Video,Lifestyle,91,365,10,Lead Form,0,1,0
+AD00035,Food & Beverage,Carousel,Urgency,31,320,15,Product Page,0,1,1
+AD00036,Electronics,Carousel,Problem-Solution,24,316,25,Lead Form,0,0,0
+AD00037,Fashion,Image,Lifestyle,21,80,40,Landing Page,0,1,0
+AD00038,Fashion,Image,Discount,79,133,25,Product Page,0,1,0
+AD00039,Home & Living,Video,Discount,74,170,15,Lead Form,0,0,0
+AD00040,Electronics,Video,Lifestyle,90,321,0,Product Page,1,1,0
+AD00041,Fashion,Collection,Urgency,83,401,10,Product Page,0,0,1
+AD00042,Home & Living,Image,Discount,52,206,0,Lead Form,0,1,0
+AD00043,Beauty,Video,Product Benefit,70,151,0,Lead Form,1,1,0
+AD00044,Fashion,Collection,Discount,20,214,30,Lead Form,1,0,0
+AD00045,Home & Living,Carousel,Social Proof,93,345,0,Product Page,0,1,0
+AD00046,Home & Living,Video,Lifestyle,82,216,20,Product Page,0,0,0
+AD00047,Electronics,Carousel,Urgency,19,146,0,Landing Page,0,1,1
+AD00048,Home & Living,Image,Urgency,72,184,30,Lead Form,0,1,1
+AD00049,Beauty,Image,Problem-Solution,59,158,20,Landing Page,0,0,0
+AD00050,Electronics,Image,Product Benefit,54,410,15,Lead Form,0,1,0
+AD00051,Fashion,Image,Social Proof,91,265,15,Collection Page,0,1,0
+AD00052,Fashion,Video,Product Benefit,72,265,20,Landing Page,0,0,0
+AD00053,Beauty,Image,Lifestyle,60,377,10,Lead Form,0,1,0
+AD00054,Food & Beverage,Image,Social Proof,26,370,15,Lead Form,0,0,0
+AD00055,Fashion,Video,Social Proof,72,366,25,Collection Page,1,0,0
+AD00056,Fashion,Image,Lifestyle,77,333,40,Product Page,0,0,0
+AD00057,Electronics,Image,Product Benefit,50,358,15,Lead Form,0,0,0
+AD00058,Food & Beverage,Carousel,Lifestyle,24,60,10,Collection Page,1,0,0
+AD00059,Home & Living,Video,Discount,94,264,5,Collection Page,0,0,0
+AD00060,Fashion,Video,Problem-Solution,76,316,20,Landing Page,0,1,0
+AD00061,Home & Living,Carousel,Product Benefit,41,265,30,Lead Form,0,0,0
+AD00062,Beauty,Image,Problem-Solution,66,48,30,Collection Page,0,1,0
+AD00063,Beauty,Collection,Discount,31,308,20,Landing Page,0,0,0
+AD00064,Home & Living,Image,Problem-Solution,92,217,25,Product Page,0,0,0
+AD00065,Food & Beverage,Image,Lifestyle,81,320,40,Landing Page,1,1,0
+AD00066,Beauty,Video,Social Proof,53,135,40,Product Page,0,0,0
+AD00067,Electronics,Image,Discount,91,63,25,Product Page,0,0,0
+AD00068,Electronics,Image,Urgency,21,83,25,Product Page,0,1,1
+AD00069,Food & Beverage,Image,Discount,37,134,15,Lead Form,1,0,0
+AD00070,Beauty,Carousel,Problem-Solution,86,299,5,Landing Page,0,0,0
+AD00071,Food & Beverage,Carousel,Lifestyle,32,419,15,Landing Page,0,1,0
+AD00072,Food & Beverage,Video,Product Benefit,23,253,10,Collection Page,0,0,0
+AD00073,Home & Living,Video,Urgency,44,381,25,Product Page,0,1,1
+AD00074,Beauty,Carousel,Social Proof,41,157,20,Product Page,1,0,0
+AD00075,Beauty,Video,Problem-Solution,91,418,25,Landing Page,0,0,0
+AD00076,Home & Living,Carousel,Social Proof,68,337,0,Lead Form,1,0,0
+AD00077,Fashion,Collection,Discount,38,238,5,Collection Page,0,0,0
+AD00078,Fashion,Video,Urgency,41,131,5,Product Page,0,1,1
+AD00079,Beauty,Carousel,Discount,60,337,15,Lead Form,0,1,0
+AD00080,Beauty,Video,Urgency,43,225,5,Collection Page,1,1,1
+AD00081,Home & Living,Video,Lifestyle,80,56,30,Product Page,0,0,0
+AD00082,Electronics,Video,Discount,83,216,0,Lead Form,0,1,0
+AD00083,Home & Living,Video,Problem-Solution,74,349,20,Collection Page,1,1,0
+AD00084,Electronics,Image,Social Proof,20,188,0,Landing Page,0,0,0
+AD00085,Electronics,Image,Lifestyle,77,98,30,Landing Page,0,0,0
+AD00086,Fashion,Image,Discount,63,259,40,Product Page,0,0,0
+AD00087,Food & Beverage,Image,Urgency,93,358,20,Product Page,1,0,1
+AD00088,Food & Beverage,Video,Problem-Solution,48,244,15,Lead Form,0,0,0
+AD00089,Beauty,Collection,Lifestyle,50,197,0,Product Page,0,0,0
+AD00090,Home & Living,Video,Discount,33,413,0,Product Page,1,1,0
+AD00091,Beauty,Carousel,Product Benefit,59,338,15,Landing Page,0,0,0
+AD00092,Fashion,Carousel,Lifestyle,75,123,5,Lead Form,0,0,0
+AD00093,Home & Living,Carousel,Lifestyle,18,270,20,Lead Form,0,1,0
+AD00094,Food & Beverage,Video,Product Benefit,70,53,0,Landing Page,0,0,0
+AD00095,Fashion,Carousel,Discount,22,220,5,Collection Page,0,0,0
+AD00096,Fashion,Image,Discount,37,162,0,Collection Page,0,0,0
+AD00097,Electronics,Collection,Problem-Solution,35,252,0,Product Page,0,1,0
+AD00098,Home & Living,Image,Product Benefit,83,241,0,Landing Page,1,0,0
+AD00099,Home & Living,Video,Product Benefit,35,381,5,Product Page,0,1,0
+AD00100,Beauty,Carousel,Urgency,72,260,5,Landing Page,0,1,1
+AD00101,Food & Beverage,Video,Urgency,43,239,40,Collection Page,0,1,1
+AD00102,Food & Beverage,Image,Lifestyle,55,100,40,Collection Page,1,1,0
+AD00103,Home & Living,Video,Social Proof,23,219,30,Collection Page,1,1,0
+AD00104,Food & Beverage,Video,Problem-Solution,29,300,15,Landing Page,1,1,0
+AD00105,Home & Living,Carousel,Product Benefit,58,209,25,Landing Page,1,0,0
+AD00106,Fashion,Collection,Social Proof,29,231,0,Product Page,1,0,0
+AD00107,Electronics,Carousel,Social Proof,58,173,20,Product Page,1,0,0
+AD00108,Electronics,Carousel,Urgency,94,326,25,Product Page,0,0,1
+AD00109,Beauty,Video,Problem-Solution,73,385,20,Collection Page,0,0,0
+AD00110,Electronics,Video,Lifestyle,69,319,0,Collection Page,0,1,0
+AD00111,Home & Living,Video,Social Proof,85,148,5,Product Page,0,0,0
+AD00112,Beauty,Image,Problem-Solution,91,324,20,Collection Page,0,0,0
+AD00113,Fashion,Collection,Social Proof,92,273,0,Collection Page,0,0,0
+AD00114,Home & Living,Carousel,Social Proof,43,196,20,Lead Form,0,1,0
+AD00115,Beauty,Collection,Problem-Solution,71,135,25,Landing Page,0,0,0
+AD00116,Beauty,Video,Product Benefit,84,182,25,Product Page,0,1,0
+AD00117,Food & Beverage,Carousel,Lifestyle,40,117,0,Product Page,0,0,0
+AD00118,Food & Beverage,Image,Problem-Solution,78,223,0,Product Page,1,0,0
+AD00119,Food & Beverage,Carousel,Discount,79,289,15,Lead Form,0,1,0
+AD00120,Home & Living,Image,Discount,53,123,10,Collection Page,0,1,0
+AD00121,Electronics,Carousel,Product Benefit,73,345,15,Collection Page,0,1,0
+AD00122,Home & Living,Video,Urgency,23,130,15,Product Page,0,1,1
+AD00123,Home & Living,Video,Lifestyle,38,353,0,Landing Page,1,0,0
+AD00124,Home & Living,Video,Product Benefit,56,312,25,Collection Page,0,1,0
+AD00125,Food & Beverage,Video,Social Proof,21,353,0,Collection Page,1,1,0
+AD00126,Home & Living,Video,Problem-Solution,93,215,30,Landing Page,0,1,0
+AD00127,Food & Beverage,Video,Urgency,53,54,15,Product Page,1,1,1
+AD00128,Electronics,Image,Urgency,61,327,25,Product Page,0,1,1
+AD00129,Fashion,Image,Social Proof,77,287,0,Product Page,0,0,0
+AD00130,Home & Living,Image,Lifestyle,63,157,5,Product Page,0,0,0
+AD00131,Home & Living,Video,Discount,44,180,0,Product Page,0,0,0
+AD00132,Beauty,Video,Problem-Solution,25,64,30,Collection Page,1,1,0
+AD00133,Food & Beverage,Carousel,Discount,34,195,15,Collection Page,1,0,0
+AD00134,Home & Living,Image,Problem-Solution,56,403,15,Lead Form,0,1,0
+AD00135,Electronics,Video,Urgency,62,179,0,Collection Page,1,0,1
+AD00136,Food & Beverage,Image,Product Benefit,52,188,10,Collection Page,0,0,0
+AD00137,Beauty,Video,Urgency,92,190,0,Product Page,1,0,1
+AD00138,Food & Beverage,Carousel,Urgency,69,291,20,Lead Form,0,0,1
+AD00139,Fashion,Image,Problem-Solution,43,323,20,Lead Form,0,1,0
+AD00140,Food & Beverage,Image,Product Benefit,46,66,30,Landing Page,0,0,0
+AD00141,Food & Beverage,Image,Lifestyle,89,267,40,Lead Form,0,0,0
+AD00142,Beauty,Video,Product Benefit,64,395,40,Product Page,1,0,0
+AD00143,Fashion,Carousel,Discount,90,240,10,Collection Page,0,0,0
+AD00144,Electronics,Video,Urgency,53,394,0,Collection Page,0,0,1
+AD00145,Food & Beverage,Video,Social Proof,36,75,15,Landing Page,1,0,0
+AD00146,Home & Living,Image,Product Benefit,94,292,15,Product Page,0,1,0
+AD00147,Food & Beverage,Carousel,Social Proof,18,358,25,Product Page,0,1,0
+AD00148,Food & Beverage,Carousel,Problem-Solution,92,341,0,Landing Page,0,1,0
+AD00149,Fashion,Video,Problem-Solution,45,398,25,Product Page,0,0,0
+AD00150,Electronics,Image,Product Benefit,55,368,20,Collection Page,1,0,0
+AD00151,Fashion,Video,Product Benefit,24,58,15,Product Page,0,0,0
+AD00152,Beauty,Collection,Lifestyle,36,178,40,Lead Form,0,0,0
+AD00153,Fashion,Image,Social Proof,84,276,20,Lead Form,0,0,0
+AD00154,Home & Living,Video,Discount,47,91,40,Collection Page,0,0,0
+AD00155,Electronics,Image,Social Proof,73,396,5,Product Page,0,0,0
+AD00156,Fashion,Image,Urgency,55,390,40,Lead Form,0,0,1
+AD00157,Electronics,Video,Urgency,39,223,40,Product Page,1,0,1
+AD00158,Home & Living,Image,Lifestyle,66,208,30,Lead Form,0,1,0
+AD00159,Home & Living,Video,Problem-Solution,58,125,15,Landing Page,1,1,0
+AD00160,Fashion,Video,Product Benefit,26,345,5,Collection Page,0,0,0
+AD00161,Beauty,Image,Social Proof,78,224,20,Product Page,1,0,0
+AD00162,Beauty,Video,Product Benefit,55,263,0,Product Page,0,0,0
+AD00163,Beauty,Carousel,Product Benefit,73,135,0,Lead Form,1,0,0
+AD00164,Beauty,Video,Product Benefit,36,67,10,Collection Page,0,0,0
+AD00165,Electronics,Carousel,Urgency,45,217,30,Product Page,0,0,1
+AD00166,Fashion,Image,Product Benefit,82,312,15,Product Page,0,0,0
+AD00167,Fashion,Collection,Problem-Solution,81,272,10,Lead Form,1,0,0
+AD00168,Beauty,Image,Urgency,91,67,0,Product Page,1,1,1
+AD00169,Electronics,Video,Social Proof,94,350,30,Product Page,1,1,0
+AD00170,Beauty,Collection,Urgency,77,262,5,Landing Page,0,0,1
+AD00171,Home & Living,Video,Social Proof,74,348,0,Product Page,0,0,0
+AD00172,Beauty,Carousel,Discount,54,242,15,Landing Page,0,1,0
+AD00173,Fashion,Video,Problem-Solution,92,81,5,Collection Page,0,0,0
+AD00174,Beauty,Video,Product Benefit,79,270,30,Product Page,0,1,0
+AD00175,Beauty,Collection,Discount,24,105,30,Landing Page,1,0,0
+AD00176,Electronics,Video,Product Benefit,21,248,5,Product Page,0,1,0
+AD00177,Food & Beverage,Video,Lifestyle,32,242,25,Landing Page,0,0,0
+AD00178,Home & Living,Carousel,Urgency,56,366,15,Lead Form,0,0,1
+AD00179,Home & Living,Video,Problem-Solution,52,405,15,Landing Page,0,1,0
+AD00180,Home & Living,Collection,Product Benefit,25,275,40,Product Page,0,1,0
+AD00181,Food & Beverage,Video,Lifestyle,36,272,10,Landing Page,0,0,0
+AD00182,Home & Living,Video,Product Benefit,22,351,15,Lead Form,0,1,0
+AD00183,Home & Living,Collection,Product Benefit,74,377,5,Product Page,0,1,0
+AD00184,Food & Beverage,Carousel,Lifestyle,72,184,40,Lead Form,0,0,0
+AD00185,Fashion,Image,Product Benefit,92,261,30,Product Page,1,0,0
+AD00186,Home & Living,Carousel,Lifestyle,24,187,5,Product Page,0,0,0
+AD00187,Fashion,Video,Discount,41,284,25,Landing Page,1,1,0
+AD00188,Electronics,Image,Lifestyle,38,328,25,Lead Form,1,0,0
+AD00189,Electronics,Image,Social Proof,52,303,25,Lead Form,0,0,0
+AD00190,Beauty,Image,Social Proof,66,167,20,Landing Page,0,0,0
+AD00191,Food & Beverage,Video,Lifestyle,82,323,0,Product Page,1,0,0
+AD00192,Home & Living,Image,Discount,89,404,20,Landing Page,0,0,0
+AD00193,Home & Living,Video,Lifestyle,92,405,30,Collection Page,0,0,0
+AD00194,Fashion,Video,Discount,74,125,25,Lead Form,1,0,0
+AD00195,Fashion,Video,Problem-Solution,29,131,20,Lead Form,1,0,0
+AD00196,Food & Beverage,Carousel,Product Benefit,37,284,10,Lead Form,1,0,0
+AD00197,Fashion,Image,Problem-Solution,69,357,30,Collection Page,1,0,0
+AD00198,Food & Beverage,Collection,Product Benefit,42,75,5,Product Page,0,0,0
+AD00199,Food & Beverage,Video,Urgency,58,363,10,Collection Page,0,1,1
+AD00200,Beauty,Carousel,Problem-Solution,68,302,0,Product Page,1,0,0
+AD00201,Home & Living,Video,Urgency,47,71,20,Lead Form,0,0,1
+AD00202,Home & Living,Video,Urgency,33,97,0,Product Page,0,0,1
+AD00203,Home & Living,Image,Problem-Solution,26,177,10,Landing Page,0,1,0
+AD00204,Fashion,Image,Urgency,72,369,25,Landing Page,1,1,1
+AD00205,Electronics,Video,Social Proof,61,392,15,Product Page,0,1,0
+AD00206,Home & Living,Video,Social Proof,92,132,25,Product Page,1,0,0
+AD00207,Electronics,Carousel,Discount,69,322,15,Product Page,0,0,0
+AD00208,Electronics,Carousel,Urgency,74,408,40,Collection Page,0,0,1
+AD00209,Electronics,Collection,Product Benefit,78,135,30,Landing Page,0,0,0
+AD00210,Home & Living,Video,Discount,69,161,0,Collection Page,1,1,0
+AD00211,Electronics,Video,Lifestyle,79,402,15,Landing Page,0,0,0
+AD00212,Fashion,Carousel,Lifestyle,21,215,20,Product Page,1,1,0
+AD00213,Electronics,Image,Product Benefit,76,85,20,Product Page,0,1,0
+AD00214,Beauty,Image,Social Proof,63,282,15,Lead Form,0,1,0
+AD00215,Home & Living,Video,Product Benefit,87,151,0,Lead Form,0,0,0
+AD00216,Electronics,Collection,Problem-Solution,29,79,15,Product Page,1,1,0
+AD00217,Fashion,Carousel,Product Benefit,33,64,40,Lead Form,0,0,0
+AD00218,Beauty,Image,Discount,92,375,15,Landing Page,1,0,0
+AD00219,Fashion,Video,Product Benefit,72,158,15,Product Page,0,0,0
+AD00220,Beauty,Video,Lifestyle,45,158,5,Collection Page,0,1,0
+AD00221,Electronics,Carousel,Product Benefit,61,230,30,Product Page,0,1,0
+AD00222,Beauty,Carousel,Product Benefit,72,301,20,Collection Page,0,0,0
+AD00223,Food & Beverage,Image,Discount,64,144,20,Product Page,0,1,0
+AD00224,Fashion,Video,Product Benefit,47,412,0,Collection Page,0,0,0
+AD00225,Beauty,Video,Discount,79,244,40,Collection Page,0,1,0
+AD00226,Electronics,Carousel,Lifestyle,80,70,25,Collection Page,0,0,0
+AD00227,Home & Living,Carousel,Problem-Solution,79,270,0,Lead Form,0,0,0
+AD00228,Fashion,Video,Problem-Solution,48,63,5,Product Page,0,0,0
+AD00229,Home & Living,Image,Problem-Solution,21,101,15,Collection Page,0,1,0
+AD00230,Food & Beverage,Video,Product Benefit,92,107,25,Lead Form,0,1,0
+AD00231,Food & Beverage,Carousel,Social Proof,47,315,30,Product Page,0,0,0
+AD00232,Food & Beverage,Carousel,Discount,27,142,20,Collection Page,0,0,0
+AD00233,Beauty,Image,Social Proof,76,215,0,Lead Form,0,0,0
+AD00234,Food & Beverage,Collection,Problem-Solution,42,301,40,Landing Page,0,1,0
+AD00235,Beauty,Carousel,Social Proof,25,172,0,Landing Page,0,0,0
+AD00236,Fashion,Collection,Problem-Solution,46,220,10,Lead Form,0,0,0
+AD00237,Food & Beverage,Video,Product Benefit,36,174,5,Landing Page,1,0,0
+AD00238,Electronics,Video,Social Proof,79,311,30,Lead Form,1,0,0
+AD00239,Food & Beverage,Image,Problem-Solution,24,316,0,Lead Form,0,1,0
+AD00240,Electronics,Image,Product Benefit,60,103,0,Lead Form,0,0,0
+AD00241,Food & Beverage,Video,Product Benefit,72,331,5,Product Page,0,0,0
+AD00242,Beauty,Collection,Discount,21,276,10,Lead Form,0,0,0
+AD00243,Home & Living,Collection,Lifestyle,78,240,15,Collection Page,1,0,0
+AD00244,Food & Beverage,Carousel,Urgency,45,148,0,Product Page,0,0,1
+AD00245,Home & Living,Carousel,Product Benefit,48,414,15,Product Page,0,0,0
+AD00246,Fashion,Image,Product Benefit,28,80,25,Product Page,1,1,0
+AD00247,Home & Living,Image,Product Benefit,18,316,0,Product Page,1,0,0
+AD00248,Home & Living,Carousel,Discount,36,332,30,Collection Page,0,0,0
+AD00249,Home & Living,Image,Product Benefit,25,377,25,Landing Page,0,0,0
+AD00250,Electronics,Video,Lifestyle,43,332,15,Lead Form,1,0,0
+AD00251,Fashion,Carousel,Discount,51,101,20,Product Page,1,0,0
+AD00252,Fashion,Carousel,Social Proof,63,361,0,Landing Page,0,1,0
+AD00253,Beauty,Collection,Urgency,35,342,0,Lead Form,1,0,1
+AD00254,Home & Living,Carousel,Social Proof,89,385,10,Collection Page,0,1,0
+AD00255,Fashion,Image,Urgency,76,91,15,Product Page,0,0,1
+AD00256,Electronics,Video,Discount,66,67,20,Lead Form,0,0,0
+AD00257,Home & Living,Video,Urgency,69,328,20,Lead Form,0,0,1
+AD00258,Fashion,Video,Lifestyle,49,328,0,Collection Page,0,1,0
+AD00259,Electronics,Image,Lifestyle,26,147,15,Landing Page,0,0,0
+AD00260,Home & Living,Image,Social Proof,81,405,25,Collection Page,0,1,0
+AD00261,Electronics,Carousel,Product Benefit,46,117,10,Collection Page,1,0,0
+AD00262,Home & Living,Image,Problem-Solution,47,345,25,Landing Page,0,0,0
+AD00263,Home & Living,Collection,Urgency,94,252,30,Product Page,0,0,1
+AD00264,Home & Living,Image,Social Proof,39,269,25,Landing Page,1,0,0
+AD00265,Fashion,Image,Urgency,42,358,0,Product Page,0,0,1
+AD00266,Beauty,Image,Problem-Solution,66,207,10,Lead Form,1,0,0
+AD00267,Fashion,Carousel,Problem-Solution,20,404,20,Landing Page,0,0,0
+AD00268,Electronics,Video,Social Proof,44,96,15,Lead Form,0,0,0
+AD00269,Fashion,Video,Problem-Solution,76,401,15,Collection Page,0,1,0
+AD00270,Electronics,Video,Social Proof,70,138,20,Landing Page,0,1,0
+AD00271,Beauty,Video,Product Benefit,67,326,40,Lead Form,0,0,0
+AD00272,Food & Beverage,Image,Social Proof,20,178,30,Landing Page,0,0,0
+AD00273,Beauty,Image,Discount,67,379,15,Landing Page,0,0,0
+AD00274,Fashion,Video,Lifestyle,91,358,40,Landing Page,0,0,0
+AD00275,Electronics,Video,Lifestyle,41,377,5,Lead Form,0,0,0
+AD00276,Food & Beverage,Carousel,Discount,81,176,30,Lead Form,0,0,0
+AD00277,Beauty,Collection,Social Proof,69,135,20,Product Page,0,0,0
+AD00278,Food & Beverage,Carousel,Urgency,34,186,15,Landing Page,1,0,1
+AD00279,Home & Living,Image,Lifestyle,18,294,30,Lead Form,0,0,0
+AD00280,Home & Living,Image,Social Proof,48,246,30,Lead Form,1,0,0
+AD00281,Beauty,Video,Problem-Solution,64,71,15,Landing Page,1,0,0
+AD00282,Food & Beverage,Image,Urgency,56,338,20,Landing Page,0,0,1
+AD00283,Fashion,Carousel,Product Benefit,45,134,20,Landing Page,0,1,0
+AD00284,Beauty,Image,Discount,85,345,40,Landing Page,0,0,0
+AD00285,Home & Living,Carousel,Product Benefit,19,220,10,Lead Form,1,0,0
+AD00286,Beauty,Video,Urgency,28,405,5,Collection Page,0,1,1
+AD00287,Food & Beverage,Video,Problem-Solution,50,107,25,Landing Page,0,0,0
+AD00288,Electronics,Video,Discount,60,252,10,Landing Page,1,0,0
+AD00289,Electronics,Image,Social Proof,34,331,0,Collection Page,0,1,0
+AD00290,Electronics,Video,Lifestyle,73,85,5,Landing Page,0,1,0
+AD00291,Food & Beverage,Carousel,Lifestyle,65,82,15,Collection Page,0,1,0
+AD00292,Fashion,Collection,Urgency,30,127,40,Product Page,1,1,1
+AD00293,Beauty,Video,Lifestyle,78,83,5,Landing Page,0,1,0
+AD00294,Beauty,Video,Lifestyle,47,311,30,Collection Page,0,0,0
+AD00295,Beauty,Carousel,Problem-Solution,43,419,10,Collection Page,0,0,0
+AD00296,Fashion,Image,Urgency,32,53,25,Product Page,0,0,1
+AD00297,Beauty,Video,Lifestyle,26,391,10,Collection Page,1,0,0
+AD00298,Electronics,Video,Problem-Solution,34,240,15,Product Page,0,1,0
+AD00299,Home & Living,Image,Product Benefit,58,184,20,Product Page,0,0,0
+AD00300,Electronics,Image,Urgency,35,73,20,Landing Page,1,1,1
+AD00301,Electronics,Image,Product Benefit,91,206,25,Landing Page,0,0,0
+AD00302,Food & Beverage,Video,Lifestyle,27,289,15,Collection Page,0,0,0
+AD00303,Beauty,Image,Discount,27,147,5,Collection Page,1,1,0
+AD00304,Food & Beverage,Video,Discount,60,198,10,Collection Page,1,0,0
+AD00305,Beauty,Video,Discount,74,78,20,Lead Form,0,0,0
+AD00306,Beauty,Image,Urgency,94,295,0,Collection Page,0,0,1
+AD00307,Food & Beverage,Collection,Discount,27,216,0,Product Page,0,0,0
+AD00308,Beauty,Carousel,Problem-Solution,30,271,0,Product Page,0,0,0
+AD00309,Beauty,Image,Lifestyle,73,375,20,Landing Page,0,1,0
+AD00310,Food & Beverage,Video,Lifestyle,35,416,40,Landing Page,0,1,0
+AD00311,Electronics,Video,Product Benefit,32,100,30,Lead Form,0,1,0
+AD00312,Food & Beverage,Video,Lifestyle,79,386,30,Landing Page,0,1,0
+AD00313,Fashion,Image,Social Proof,33,289,20,Product Page,1,1,0
+AD00314,Home & Living,Image,Product Benefit,85,356,20,Landing Page,1,0,0
+AD00315,Electronics,Video,Urgency,64,341,15,Lead Form,1,1,1
+AD00316,Beauty,Image,Problem-Solution,93,277,5,Landing Page,0,1,0
+AD00317,Food & Beverage,Carousel,Social Proof,76,326,20,Collection Page,0,0,0
+AD00318,Home & Living,Carousel,Product Benefit,25,208,40,Collection Page,0,0,0
+AD00319,Beauty,Image,Lifestyle,18,270,0,Collection Page,0,1,0
+AD00320,Electronics,Video,Product Benefit,65,158,20,Landing Page,1,1,0
+AD00321,Home & Living,Collection,Product Benefit,42,285,25,Lead Form,0,1,0
+AD00322,Beauty,Carousel,Product Benefit,56,119,20,Lead Form,0,0,0
+AD00323,Food & Beverage,Image,Social Proof,88,198,30,Product Page,0,1,0
+AD00324,Electronics,Image,Social Proof,84,291,25,Product Page,0,0,0
+AD00325,Fashion,Video,Urgency,59,163,20,Product Page,1,1,1
+AD00326,Food & Beverage,Image,Lifestyle,92,383,30,Collection Page,0,1,0
+AD00327,Beauty,Video,Product Benefit,40,285,0,Landing Page,0,1,0
+AD00328,Beauty,Image,Product Benefit,72,46,5,Collection Page,0,1,0
+AD00329,Fashion,Image,Discount,78,215,0,Product Page,0,0,0
+AD00330,Fashion,Image,Social Proof,87,304,15,Collection Page,0,1,0
+AD00331,Food & Beverage,Carousel,Lifestyle,53,418,10,Product Page,0,1,0
+AD00332,Home & Living,Image,Discount,18,157,0,Lead Form,1,0,0
+AD00333,Beauty,Video,Social Proof,27,406,30,Product Page,1,0,0
+AD00334,Electronics,Image,Discount,64,291,0,Product Page,0,1,0
+AD00335,Food & Beverage,Image,Problem-Solution,66,396,10,Collection Page,1,0,0
+AD00336,Food & Beverage,Video,Discount,29,154,30,Landing Page,0,0,0
+AD00337,Beauty,Image,Urgency,61,394,15,Lead Form,0,0,1
+AD00338,Home & Living,Carousel,Lifestyle,22,412,0,Landing Page,0,0,0
+AD00339,Fashion,Carousel,Lifestyle,80,150,25,Collection Page,1,0,0
+AD00340,Beauty,Carousel,Discount,70,155,25,Collection Page,1,1,0
+AD00341,Fashion,Video,Product Benefit,36,151,0,Collection Page,0,0,0
+AD00342,Beauty,Carousel,Problem-Solution,60,150,0,Landing Page,0,1,0
+AD00343,Beauty,Collection,Product Benefit,24,83,15,Collection Page,1,0,0
+AD00344,Food & Beverage,Video,Discount,44,232,15,Lead Form,0,1,0
+AD00345,Beauty,Video,Problem-Solution,60,352,20,Collection Page,0,0,0
+AD00346,Food & Beverage,Video,Problem-Solution,25,359,5,Product Page,0,1,0
+AD00347,Fashion,Video,Product Benefit,36,227,25,Lead Form,0,1,0
+AD00348,Electronics,Image,Problem-Solution,37,76,10,Collection Page,0,1,0
+AD00349,Home & Living,Video,Discount,78,276,30,Collection Page,0,0,0
+AD00350,Fashion,Carousel,Problem-Solution,51,98,0,Landing Page,1,0,0
+AD00351,Beauty,Video,Problem-Solution,71,54,5,Product Page,0,0,0
+AD00352,Beauty,Video,Product Benefit,44,185,15,Product Page,0,0,0
+AD00353,Electronics,Image,Urgency,58,88,25,Product Page,0,0,1
+AD00354,Beauty,Image,Social Proof,69,111,20,Collection Page,0,0,0
+AD00355,Home & Living,Video,Urgency,18,379,20,Product Page,0,0,1
+AD00356,Home & Living,Video,Product Benefit,53,57,30,Product Page,0,0,0
+AD00357,Food & Beverage,Image,Problem-Solution,28,145,15,Product Page,0,0,0
+AD00358,Electronics,Collection,Urgency,26,224,0,Lead Form,1,0,1
+AD00359,Food & Beverage,Image,Problem-Solution,85,234,25,Product Page,0,1,0
+AD00360,Electronics,Video,Urgency,65,313,5,Product Page,0,0,1
+AD00361,Beauty,Video,Problem-Solution,85,374,0,Lead Form,1,0,0
+AD00362,Home & Living,Image,Social Proof,61,211,0,Collection Page,0,0,0
+AD00363,Food & Beverage,Video,Urgency,19,299,10,Lead Form,0,1,1
+AD00364,Beauty,Carousel,Discount,94,155,0,Product Page,1,1,0
+AD00365,Fashion,Carousel,Discount,25,342,0,Landing Page,0,0,0
+AD00366,Beauty,Video,Lifestyle,49,303,15,Lead Form,0,0,0
+AD00367,Food & Beverage,Collection,Problem-Solution,60,307,20,Landing Page,0,1,0
+AD00368,Electronics,Carousel,Lifestyle,83,183,0,Landing Page,1,1,0
+AD00369,Beauty,Carousel,Lifestyle,65,286,15,Landing Page,0,0,0
+AD00370,Food & Beverage,Image,Product Benefit,72,136,40,Collection Page,1,0,0
+AD00371,Home & Living,Image,Lifestyle,82,86,25,Collection Page,0,0,0
+AD00372,Food & Beverage,Image,Lifestyle,21,54,15,Product Page,0,1,0
+AD00373,Electronics,Carousel,Lifestyle,74,249,0,Lead Form,1,0,0
+AD00374,Beauty,Video,Urgency,83,287,0,Collection Page,1,1,1
+AD00375,Fashion,Video,Urgency,58,311,30,Landing Page,0,1,1
+AD00376,Home & Living,Video,Social Proof,82,112,15,Lead Form,0,1,0
+AD00377,Beauty,Image,Social Proof,29,72,25,Lead Form,1,1,0
+AD00378,Electronics,Video,Urgency,55,190,10,Collection Page,0,0,1
+AD00379,Fashion,Carousel,Social Proof,41,401,40,Collection Page,0,1,0
+AD00380,Beauty,Video,Discount,29,274,0,Collection Page,0,1,0
+AD00381,Beauty,Video,Urgency,45,104,20,Collection Page,1,1,1
+AD00382,Home & Living,Image,Social Proof,61,122,20,Lead Form,0,0,0
+AD00383,Fashion,Video,Social Proof,61,353,15,Product Page,0,0,0
+AD00384,Home & Living,Image,Urgency,21,149,0,Product Page,0,1,1
+AD00385,Beauty,Carousel,Social Proof,85,76,10,Product Page,0,0,0
+AD00386,Food & Beverage,Carousel,Urgency,70,138,30,Collection Page,0,1,1
+AD00387,Beauty,Video,Discount,89,341,20,Lead Form,0,0,0
+AD00388,Beauty,Image,Social Proof,50,78,0,Lead Form,0,0,0
+AD00389,Food & Beverage,Collection,Product Benefit,78,248,0,Lead Form,0,1,0
+AD00390,Food & Beverage,Video,Urgency,36,415,30,Landing Page,0,1,1
+AD00391,Fashion,Video,Discount,91,417,25,Lead Form,1,0,0
+AD00392,Home & Living,Carousel,Product Benefit,67,298,15,Product Page,0,0,0
+AD00393,Electronics,Carousel,Lifestyle,34,385,20,Landing Page,0,0,0
+AD00394,Food & Beverage,Video,Lifestyle,51,218,25,Product Page,0,0,0
+AD00395,Home & Living,Video,Urgency,84,76,30,Landing Page,0,0,1
+AD00396,Food & Beverage,Carousel,Urgency,89,101,5,Collection Page,1,0,1
+AD00397,Food & Beverage,Video,Discount,40,281,15,Lead Form,0,0,0
+AD00398,Home & Living,Image,Urgency,24,84,20,Landing Page,1,0,1
+AD00399,Food & Beverage,Collection,Problem-Solution,89,175,30,Landing Page,0,1,0
+AD00400,Beauty,Video,Discount,67,286,20,Product Page,1,1,0
+AD00401,Fashion,Video,Discount,78,281,0,Lead Form,0,0,0
+AD00402,Electronics,Image,Problem-Solution,48,74,15,Product Page,0,1,0
+AD00403,Home & Living,Carousel,Problem-Solution,40,146,0,Collection Page,0,0,0
+AD00404,Home & Living,Image,Urgency,40,312,15,Lead Form,0,0,1
+AD00405,Electronics,Video,Lifestyle,86,235,20,Landing Page,0,0,0
+AD00406,Electronics,Video,Discount,48,143,10,Collection Page,0,1,0
+AD00407,Fashion,Image,Product Benefit,34,400,0,Collection Page,1,0,0
+AD00408,Food & Beverage,Video,Discount,26,263,5,Landing Page,1,0,0
+AD00409,Beauty,Collection,Discount,85,218,20,Lead Form,0,1,0
+AD00410,Fashion,Collection,Discount,69,312,0,Lead Form,0,1,0
+AD00411,Home & Living,Video,Urgency,76,309,0,Landing Page,0,1,1
+AD00412,Beauty,Image,Discount,57,350,25,Collection Page,1,1,0
+AD00413,Food & Beverage,Video,Product Benefit,84,370,20,Collection Page,0,1,0
+AD00414,Home & Living,Video,Social Proof,88,341,0,Product Page,0,0,0
+AD00415,Electronics,Image,Discount,45,72,20,Product Page,0,1,0
+AD00416,Fashion,Image,Lifestyle,85,87,0,Collection Page,0,0,0
+AD00417,Electronics,Image,Problem-Solution,22,193,40,Collection Page,0,0,0
+AD00418,Fashion,Image,Problem-Solution,30,71,15,Landing Page,0,1,0
+AD00419,Food & Beverage,Image,Discount,70,230,5,Landing Page,1,0,0
+AD00420,Fashion,Image,Discount,34,68,0,Collection Page,1,0,0
+AD00421,Home & Living,Image,Problem-Solution,83,214,5,Collection Page,0,0,0
+AD00422,Fashion,Image,Social Proof,32,344,15,Collection Page,0,1,0
+AD00423,Beauty,Video,Urgency,67,138,0,Collection Page,1,1,1
+AD00424,Fashion,Carousel,Problem-Solution,79,208,30,Landing Page,0,0,0
+AD00425,Electronics,Carousel,Product Benefit,22,192,20,Collection Page,0,0,0
+AD00426,Home & Living,Video,Discount,89,241,0,Landing Page,0,1,0
+AD00427,Beauty,Video,Social Proof,68,355,20,Lead Form,0,1,0
+AD00428,Beauty,Collection,Discount,30,123,20,Product Page,0,0,0
+AD00429,Electronics,Image,Social Proof,94,110,10,Product Page,0,0,0
+AD00430,Food & Beverage,Image,Product Benefit,39,85,10,Collection Page,0,0,0
+AD00431,Home & Living,Image,Problem-Solution,62,358,0,Product Page,0,0,0
+AD00432,Beauty,Video,Social Proof,40,209,30,Collection Page,0,1,0
+AD00433,Beauty,Video,Problem-Solution,65,355,30,Lead Form,0,0,0
+AD00434,Food & Beverage,Carousel,Social Proof,55,250,10,Landing Page,1,1,0
+AD00435,Food & Beverage,Collection,Product Benefit,67,319,15,Landing Page,1,1,0
+AD00436,Food & Beverage,Image,Discount,72,283,30,Product Page,1,1,0
+AD00437,Electronics,Video,Discount,23,200,0,Product Page,1,1,0
+AD00438,Food & Beverage,Image,Product Benefit,23,131,30,Landing Page,0,0,0
+AD00439,Electronics,Carousel,Social Proof,48,246,5,Collection Page,0,0,0
+AD00440,Home & Living,Image,Social Proof,65,395,15,Landing Page,0,0,0
+AD00441,Fashion,Video,Lifestyle,88,95,30,Product Page,0,1,0
+AD00442,Food & Beverage,Video,Product Benefit,57,81,5,Landing Page,1,1,0
+AD00443,Home & Living,Video,Discount,35,116,20,Product Page,0,0,0
+AD00444,Food & Beverage,Video,Lifestyle,61,75,0,Collection Page,1,1,0
+AD00445,Fashion,Image,Problem-Solution,61,372,10,Landing Page,0,0,0
+AD00446,Fashion,Image,Product Benefit,77,254,25,Collection Page,0,0,0
+AD00447,Home & Living,Image,Problem-Solution,58,314,25,Collection Page,1,0,0
+AD00448,Home & Living,Video,Problem-Solution,32,50,0,Landing Page,0,1,0
+AD00449,Home & Living,Image,Discount,57,351,40,Landing Page,1,0,0
+AD00450,Food & Beverage,Image,Product Benefit,54,308,40,Product Page,1,0,0
+AD00451,Home & Living,Video,Discount,27,275,20,Product Page,1,1,0
+AD00452,Home & Living,Video,Problem-Solution,24,118,20,Lead Form,1,0,0
+AD00453,Food & Beverage,Video,Lifestyle,37,312,15,Lead Form,0,0,0
+AD00454,Beauty,Video,Social Proof,66,374,30,Product Page,0,0,0
+AD00455,Electronics,Video,Lifestyle,63,354,25,Landing Page,1,0,0
+AD00456,Electronics,Video,Lifestyle,82,398,25,Landing Page,0,0,0
+AD00457,Beauty,Image,Discount,62,349,0,Product Page,0,0,0
+AD00458,Fashion,Image,Discount,85,211,25,Landing Page,0,1,0
+AD00459,Home & Living,Image,Discount,71,227,20,Landing Page,0,1,0
+AD00460,Beauty,Image,Problem-Solution,54,209,0,Landing Page,0,1,0
+AD00461,Fashion,Video,Social Proof,74,118,20,Lead Form,1,0,0
+AD00462,Fashion,Image,Lifestyle,88,238,30,Lead Form,0,0,0
+AD00463,Fashion,Video,Urgency,65,112,20,Lead Form,0,0,1
+AD00464,Fashion,Carousel,Lifestyle,54,251,5,Collection Page,0,0,0
+AD00465,Beauty,Video,Problem-Solution,90,335,25,Landing Page,0,0,0
+AD00466,Fashion,Video,Lifestyle,35,140,20,Landing Page,0,0,0
+AD00467,Food & Beverage,Video,Discount,75,260,30,Landing Page,0,1,0
+AD00468,Home & Living,Video,Social Proof,85,255,10,Lead Form,0,1,0
+AD00469,Electronics,Image,Product Benefit,87,292,30,Landing Page,0,0,0
+AD00470,Beauty,Video,Lifestyle,49,124,15,Landing Page,0,1,0
+AD00471,Home & Living,Video,Discount,19,287,5,Product Page,0,0,0
+AD00472,Food & Beverage,Image,Product Benefit,53,370,40,Landing Page,1,1,0
+AD00473,Beauty,Video,Problem-Solution,84,363,10,Lead Form,1,1,0
+AD00474,Fashion,Video,Discount,77,297,30,Lead Form,1,0,0
+AD00475,Electronics,Video,Product Benefit,75,265,0,Landing Page,1,0,0
+AD00476,Home & Living,Video,Urgency,76,320,10,Landing Page,0,0,1
+AD00477,Home & Living,Carousel,Lifestyle,94,251,25,Lead Form,1,1,0
+AD00478,Beauty,Image,Problem-Solution,84,82,20,Lead Form,0,0,0
+AD00479,Fashion,Collection,Discount,27,317,5,Collection Page,1,1,0
+AD00480,Fashion,Image,Social Proof,77,193,25,Collection Page,0,0,0
+AD00481,Electronics,Video,Problem-Solution,34,58,0,Landing Page,0,1,0
+AD00482,Food & Beverage,Video,Discount,32,388,30,Lead Form,0,0,0
+AD00483,Food & Beverage,Image,Discount,23,234,40,Lead Form,0,1,0
+AD00484,Electronics,Carousel,Problem-Solution,34,370,5,Product Page,0,1,0
+AD00485,Home & Living,Video,Social Proof,75,165,40,Lead Form,0,0,0
+AD00486,Beauty,Video,Discount,53,251,20,Landing Page,1,0,0
+AD00487,Food & Beverage,Image,Urgency,56,85,30,Landing Page,0,0,1
+AD00488,Home & Living,Video,Product Benefit,43,308,15,Lead Form,0,1,0
+AD00489,Home & Living,Image,Product Benefit,51,59,5,Collection Page,0,1,0
+AD00490,Home & Living,Carousel,Social Proof,79,300,30,Landing Page,0,0,0
+AD00491,Electronics,Carousel,Problem-Solution,49,215,0,Product Page,0,1,0
+AD00492,Food & Beverage,Video,Urgency,30,417,5,Lead Form,0,1,1
+AD00493,Fashion,Video,Urgency,90,62,0,Lead Form,0,1,1
+AD00494,Electronics,Collection,Social Proof,74,318,30,Collection Page,0,0,0
+AD00495,Electronics,Video,Problem-Solution,54,411,15,Collection Page,0,0,0
+AD00496,Beauty,Video,Social Proof,30,221,15,Collection Page,0,1,0
+AD00497,Beauty,Carousel,Urgency,44,100,10,Collection Page,1,1,1
+AD00498,Food & Beverage,Video,Problem-Solution,37,335,25,Product Page,1,1,0
+AD00499,Food & Beverage,Video,Problem-Solution,44,94,25,Landing Page,0,1,0
+AD00500,Beauty,Video,Product Benefit,52,193,0,Lead Form,0,0,0
+AD00501,Home & Living,Image,Social Proof,66,416,30,Product Page,1,1,0
+AD00502,Home & Living,Image,Problem-Solution,38,76,15,Landing Page,0,1,0
+AD00503,Food & Beverage,Image,Lifestyle,55,206,15,Product Page,0,1,0
+AD00504,Beauty,Image,Urgency,92,106,20,Landing Page,0,1,1
+AD00505,Beauty,Image,Discount,35,113,5,Product Page,0,0,0
+AD00506,Food & Beverage,Carousel,Urgency,53,407,0,Product Page,1,0,1
+AD00507,Electronics,Image,Urgency,68,205,20,Product Page,1,1,1
+AD00508,Beauty,Image,Problem-Solution,69,412,5,Collection Page,0,1,0
+AD00509,Home & Living,Video,Social Proof,64,322,20,Collection Page,0,0,0
+AD00510,Home & Living,Video,Product Benefit,50,304,30,Collection Page,1,1,0
+AD00511,Fashion,Video,Social Proof,23,347,25,Product Page,0,0,0
+AD00512,Fashion,Collection,Urgency,56,151,5,Lead Form,0,0,1
+AD00513,Home & Living,Video,Urgency,58,136,15,Landing Page,0,1,1
+AD00514,Food & Beverage,Image,Social Proof,45,392,10,Lead Form,1,1,0
+AD00515,Beauty,Carousel,Product Benefit,42,129,20,Collection Page,0,1,0
+AD00516,Food & Beverage,Video,Lifestyle,86,312,15,Landing Page,0,1,0
+AD00517,Home & Living,Carousel,Social Proof,53,126,30,Product Page,1,0,0
+AD00518,Food & Beverage,Video,Problem-Solution,69,83,25,Lead Form,0,0,0
+AD00519,Electronics,Video,Discount,42,313,10,Collection Page,0,1,0
+AD00520,Electronics,Image,Urgency,46,413,0,Landing Page,1,0,1
+AD00521,Beauty,Video,Problem-Solution,54,338,15,Landing Page,1,0,0
+AD00522,Electronics,Video,Social Proof,36,240,5,Product Page,0,0,0
+AD00523,Electronics,Video,Lifestyle,18,183,5,Collection Page,0,0,0
+AD00524,Fashion,Image,Urgency,62,67,30,Landing Page,1,0,1
+AD00525,Electronics,Carousel,Lifestyle,33,169,10,Landing Page,0,0,0
+AD00526,Fashion,Carousel,Social Proof,45,164,20,Lead Form,0,1,0
+AD00527,Home & Living,Video,Product Benefit,90,61,20,Collection Page,0,0,0
+AD00528,Electronics,Image,Problem-Solution,33,328,15,Product Page,0,0,0
+AD00529,Home & Living,Image,Urgency,54,281,30,Landing Page,0,0,1
+AD00530,Electronics,Image,Product Benefit,83,338,0,Collection Page,0,1,0
+AD00531,Beauty,Carousel,Social Proof,31,163,25,Collection Page,0,0,0
+AD00532,Beauty,Collection,Urgency,35,228,40,Lead Form,0,0,1
+AD00533,Food & Beverage,Video,Lifestyle,73,105,20,Collection Page,0,1,0
+AD00534,Fashion,Collection,Social Proof,56,199,5,Product Page,0,0,0
+AD00535,Home & Living,Collection,Urgency,82,110,0,Landing Page,0,0,1
+AD00536,Food & Beverage,Video,Problem-Solution,90,351,15,Product Page,0,1,0
+AD00537,Home & Living,Video,Product Benefit,93,368,20,Landing Page,1,0,0
+AD00538,Beauty,Video,Problem-Solution,40,302,0,Collection Page,1,0,0
+AD00539,Food & Beverage,Carousel,Urgency,91,65,30,Landing Page,0,0,1
+AD00540,Electronics,Video,Discount,51,337,0,Landing Page,0,1,0
+AD00541,Fashion,Video,Social Proof,36,59,30,Product Page,1,1,0
+AD00542,Home & Living,Image,Discount,82,335,10,Landing Page,0,1,0
+AD00543,Electronics,Image,Social Proof,50,166,5,Landing Page,1,1,0
+AD00544,Food & Beverage,Video,Problem-Solution,67,232,15,Collection Page,0,1,0
+AD00545,Beauty,Video,Discount,86,63,25,Product Page,0,0,0
+AD00546,Fashion,Image,Problem-Solution,69,91,0,Collection Page,0,0,0
+AD00547,Electronics,Carousel,Urgency,27,375,20,Lead Form,0,1,1
+AD00548,Food & Beverage,Video,Lifestyle,31,183,0,Landing Page,1,1,0
+AD00549,Home & Living,Collection,Discount,76,386,15,Collection Page,1,0,0
+AD00550,Food & Beverage,Video,Urgency,61,207,0,Collection Page,0,0,1
+AD00551,Electronics,Video,Product Benefit,33,197,5,Collection Page,0,0,0
+AD00552,Electronics,Image,Lifestyle,28,86,20,Lead Form,1,0,0
+AD00553,Home & Living,Image,Product Benefit,68,68,0,Collection Page,1,1,0
+AD00554,Home & Living,Carousel,Urgency,32,168,15,Collection Page,0,1,1
+AD00555,Home & Living,Video,Problem-Solution,54,403,30,Lead Form,0,1,0
+AD00556,Home & Living,Carousel,Product Benefit,31,330,20,Collection Page,0,0,0
+AD00557,Home & Living,Video,Problem-Solution,56,273,25,Collection Page,0,1,0
+AD00558,Food & Beverage,Carousel,Product Benefit,36,357,40,Landing Page,1,0,0
+AD00559,Fashion,Carousel,Urgency,92,113,20,Collection Page,1,0,1
+AD00560,Food & Beverage,Video,Problem-Solution,21,58,10,Lead Form,1,1,0
+AD00561,Food & Beverage,Image,Discount,37,390,0,Collection Page,0,1,0
+AD00562,Beauty,Carousel,Social Proof,77,315,10,Collection Page,1,1,0
+AD00563,Beauty,Video,Social Proof,71,316,20,Landing Page,1,0,0
+AD00564,Electronics,Video,Product Benefit,87,280,20,Collection Page,0,0,0
+AD00565,Electronics,Carousel,Product Benefit,50,401,0,Collection Page,1,1,0
+AD00566,Electronics,Carousel,Discount,63,240,0,Collection Page,0,1,0
+AD00567,Electronics,Video,Lifestyle,38,134,20,Lead Form,0,0,0
+AD00568,Fashion,Video,Product Benefit,93,89,10,Landing Page,0,0,0
+AD00569,Beauty,Video,Social Proof,74,99,20,Landing Page,0,0,0
+AD00570,Electronics,Video,Discount,77,267,5,Landing Page,0,0,0
+AD00571,Beauty,Video,Product Benefit,76,339,10,Product Page,0,0,0
+AD00572,Home & Living,Image,Problem-Solution,45,349,20,Collection Page,0,1,0
+AD00573,Beauty,Video,Lifestyle,46,349,40,Lead Form,0,0,0
+AD00574,Electronics,Collection,Product Benefit,52,59,15,Landing Page,0,1,0
+AD00575,Home & Living,Collection,Social Proof,67,301,20,Product Page,0,1,0
+AD00576,Fashion,Carousel,Social Proof,57,184,0,Landing Page,1,0,0
+AD00577,Electronics,Video,Problem-Solution,68,419,5,Product Page,0,0,0
+AD00578,Fashion,Video,Problem-Solution,29,280,30,Landing Page,1,1,0
+AD00579,Home & Living,Video,Urgency,35,53,5,Collection Page,1,0,1
+AD00580,Fashion,Image,Urgency,30,371,10,Product Page,0,1,1
+AD00581,Food & Beverage,Image,Discount,55,117,0,Product Page,1,0,0
+AD00582,Food & Beverage,Image,Social Proof,88,96,10,Product Page,0,0,0
+AD00583,Home & Living,Video,Lifestyle,52,156,10,Landing Page,1,1,0
+AD00584,Beauty,Video,Discount,60,65,20,Landing Page,0,0,0
+AD00585,Electronics,Image,Lifestyle,39,374,10,Collection Page,1,0,0
+AD00586,Beauty,Image,Social Proof,31,328,0,Landing Page,0,1,0
+AD00587,Home & Living,Video,Discount,83,167,0,Product Page,0,0,0
+AD00588,Home & Living,Image,Social Proof,42,322,10,Collection Page,1,0,0
+AD00589,Beauty,Video,Urgency,62,48,15,Landing Page,1,1,1
+AD00590,Electronics,Carousel,Discount,23,214,15,Landing Page,1,0,0
+AD00591,Food & Beverage,Video,Urgency,78,152,20,Landing Page,1,0,1
+AD00592,Electronics,Video,Discount,52,249,0,Product Page,1,1,0
+AD00593,Home & Living,Image,Discount,73,112,0,Collection Page,0,1,0
+AD00594,Fashion,Video,Product Benefit,61,91,0,Landing Page,1,0,0
+AD00595,Fashion,Image,Product Benefit,93,376,0,Collection Page,0,0,0
+AD00596,Food & Beverage,Video,Product Benefit,28,323,25,Landing Page,0,1,0
+AD00597,Beauty,Video,Urgency,71,357,5,Landing Page,0,1,1
+AD00598,Home & Living,Video,Urgency,62,189,0,Lead Form,0,0,1
+AD00599,Food & Beverage,Video,Product Benefit,92,333,0,Lead Form,0,0,0
+AD00600,Food & Beverage,Video,Social Proof,27,295,10,Landing Page,1,0,0

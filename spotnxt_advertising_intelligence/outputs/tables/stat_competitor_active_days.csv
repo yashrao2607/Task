@@ -1,0 +1,9 @@
+group_col,metric,k_groups,n_total,test,statistic,p_value,effect_size_eps_sq,p_value_fdr_bh,significant_fdr_05
+message_angle,observed_active_days,6,600,Kruskal-Wallis,15.8984,0.007140259534427286,0.01835,0.057122076275418286,False
+creative_format,observed_active_days,4,600,Kruskal-Wallis,8.2594,0.04094490672734344,0.00882,0.16377962690937375,False
+industry,observed_active_days,5,600,Kruskal-Wallis,8.0219,0.09077971539415147,0.00676,0.2420792410510706,False
+platform,observed_active_days,2,600,Kruskal-Wallis,1.6179,0.2033816148097558,0.00103,0.3823018102682946,False
+cta,observed_active_days,5,600,Kruskal-Wallis,5.509,0.2389386314176841,0.00254,0.3823018102682946,False
+landing_page_type,observed_active_days,4,600,Kruskal-Wallis,3.2115,0.36015497643192806,0.00035,0.48020663524257073,False
+funnel_stage,observed_active_days,3,600,Kruskal-Wallis,0.0086,0.995713167399818,0.0,0.995713167399818,False
+discount_tier,observed_active_days,4,600,Kruskal-Wallis,0.3249,0.955286261647473,0.0,0.995713167399818,False

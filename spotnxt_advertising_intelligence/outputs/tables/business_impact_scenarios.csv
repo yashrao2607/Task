@@ -1,0 +1,6 @@
+scenario,monthly_ad_spend,roas_multiplier,projected_monthly_revenue,incremental_monthly_revenue,projected_gross_profit_proxy_30pct,incremental_gross_profit_proxy_30pct,annualized_incremental_revenue
+Baseline (Observed Blended ROAS),1000000.0,9.164,9163660.32,0.0,1749098.1,0.0,0.0
++3% Efficiency Lift,1000000.0,9.439,9438570.13,274909.81,1831571.04,82472.94,3298917.71
++5% Efficiency Lift,1000000.0,9.622,9621843.33,458183.02,1886553.0,137454.9,5498196.19
++8% Efficiency Lift,1000000.0,9.897,9896753.14,733092.83,1969025.94,219927.85,8797113.9
++10% Efficiency Lift,1000000.0,10.08,10080026.35,916366.03,2024007.9,274909.81,10996392.38

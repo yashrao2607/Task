@@ -1,0 +1,7 @@
+model,cv_group_rmse_log,cv_group_rmse_log_std,cv_group_mae_log,cv_group_r2_log,test_mae_log_roas,test_rmse_log_roas,test_r2_log_roas,test_mae_roas,test_rmse_roas,test_mae_implied_revenue,test_r2_implied_revenue
+RandomForest,0.6861,0.0292,0.533,0.326,0.5321,0.6804,0.3429,4.616,6.8805,28771.63,0.4281
+RidgeRegression,0.6902,0.032,0.5401,0.3176,0.5422,0.6813,0.3412,4.6953,7.089,29643.78,0.3899
+LinearRegression,0.6942,0.0327,0.5443,0.3097,0.5439,0.6837,0.3365,4.7063,7.0901,29708.69,0.3888
+XGBoost,0.6987,0.0328,0.5456,0.3012,0.546,0.7068,0.291,4.7209,6.8207,29696.62,0.4519
+GradientBoosting,0.6963,0.0303,0.5429,0.3058,0.5449,0.7163,0.2717,4.6714,6.8181,29351.85,0.4488
+DummyBaseline,0.8359,0.0292,0.6753,-0.0006,0.6823,0.8403,-0.0023,5.71,8.4138,35780.0,0.1285

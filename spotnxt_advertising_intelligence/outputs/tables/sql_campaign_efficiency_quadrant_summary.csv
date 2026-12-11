@@ -1,0 +1,5 @@
+efficiency_quadrant,observations,total_spend,spend_share_pct,total_revenue,revenue_share_pct,blended_roas,mean_cvr
+Low Spend / High ROAS (Untapped Gems),440,1631705.65,14.2,24493987.71,23.26,15.011,0.03224
+High Spend / High ROAS (Scalable Winners),460,4246620.29,36.96,62381380.28,59.25,14.69,0.03424
+High Spend / Low ROAS (Efficiency Drain),440,4051819.3,35.27,13584131.05,12.9,3.353,0.02211
+Low Spend / Low ROAS (Underperformers),460,1559354.74,13.57,4826375.99,4.58,3.095,0.019
