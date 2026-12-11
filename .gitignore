@@ -16,3 +16,5 @@ venv/
 # OS & editor
 .DS_Store
 Thumbs.db
+.vercel/
+spotnxt_advertising_intelligence/web/.vercel/
