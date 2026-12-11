@@ -1,0 +1,18 @@
+# Dependencies & build artifacts
+node_modules/
+web/node_modules/
+spotnxt_advertising_intelligence/web/node_modules/
+dist/
+spotnxt_advertising_intelligence/web/dist/
+
+# Python caches & virtualenvs
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# OS & editor
+.DS_Store
+Thumbs.db
